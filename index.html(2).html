@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Baby</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3e7e9;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+}
+
+/* OPENING */
+
+.start {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.start h1 {
+    font-weight: normal;
+    color: #6d414b;
+}
+
+.start p {
+    color: #777;
+    line-height: 1.6;
+}
+
+button {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    background: #9b626e;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* ENVELOPE */
+
+.envelope-area {
+    display: none;
+}
+
+.envelope {
+    position: relative;
+    width: 300px;
+    height: 190px;
+    margin: 30px auto;
+    background: #d9a9b2;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-top: 100px solid #c68e99;
+}
+
+.envelope p {
+    position: absolute;
+    width: 100%;
+    bottom: 15px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* LETTER */
+
+.letter {
+    display: none;
+    background: #fffdf9;
+    padding: 35px 28px;
+    border-radius: 5px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    color: #70454e;
+    font-weight: normal;
+}
+
+.letter p {
+    color: #555;
+    line-height: 1.8;
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.hidden {
+    display: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- START -->
+
+    <div class="start" id="start">
+
+        <h1>A Little Something For You</h1>
+
+        <p>
+            Me super bored kanina,
+           
+            so I decided mag make na lang ng letter imnida.
+        </p>
+
+        <button onclick="openEnvelope()">
+            Open
+        </button>
+
+    </div>
+
+
+    <!-- ENVELOPE -->
+
+    <div class="envelope-area" id="envelopeArea">
+
+        <div class="envelope" onclick="openLetter()">
+
+            <p>
+                Tap the envelope
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- LETTER -->
+
+    <div class="letter" id="letter">
+
+        <h2>for my baby darling imnida</h2>
+
+        <p>
+            Hi, baby girl.
+        </p>
+
+        <p>
+            I made this thing for bekos
+            
+            ay nakatulog
+        </p>
+
+        <p>
+            It may just be a simple eme eme,
+            
+            but I spent time making it kasi
+            
+            you're someone worth imnida making            something for.
+        </p>
+
+        <p>
+            I love you, team Rizza.
+        <p>
+            I love you, tomboy.
+        <p>
+            Super love kita.
+        <p>
+            Gets mo ba ako?
+        </p>
+
+        <p>
+            Thank you for the love.
+        <p>
+            Thank you for the all.
+        <p>
+            thank you for the eveything.
+        </p>
+
+        <p>
+            I love you.
+        </p>
+
+        <button onclick="showFinal()">
+            Pindutin mo nga
+        </button>
+
+    </div>
+
+
+    <!-- FINAL -->
+
+    <div class="letter" id="final">
+
+        <h2>Pindutin mo nga</h2>
+
+        <p>
+            I’m sorry for the everythings;
+            
+            For the faults of mine.
+            
+            For the hurting of u because of mine.
+            
+            For the all.
+            
+            I love you baby so much.
+        </p>
+
+        <p>
+            I may not always know the perfect words,
+            pero gets mo naman siguro ako?
+            whatever,i love you!
+        </p>
+
+        <p>
+            This was made just for you.
+        </p>
+
+        <p>
+            Bawal share sa iba.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function openEnvelope() {
+
+    document.getElementById("start").style.display = "none";
+
+    document.getElementById("envelopeArea").style.display = "block";
+
+}
+
+function openLetter() {
+
+    document.getElementById("envelopeArea").style.display = "none";
+
+    document.getElementById("letter").style.display = "block";
+
+}
+
+function showFinal() {
+
+    document.getElementById("letter").style.display = "none";
+
+    document.getElementById("final").style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, Baby!</title>
+</head>
+<body>
+  <h1>
+    Hello, Baby!
+  </h1>
+</body>
+</html>
